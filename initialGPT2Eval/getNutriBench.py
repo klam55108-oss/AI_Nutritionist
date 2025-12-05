@@ -64,7 +64,7 @@ def evaluateModel():
             print(f"No number found")
             rightwrong[1] += 1
             print(f"---- Prompt ---- :\n {prompt}")
-            print(f"---- Given Answer ----: {givenAnswer}")
+            print(f"---- Given Answer ----:\n {givenAnswer}")
             print(f"---- Correct Answer --- :\n {correctAnswer}")
             continue
 
@@ -75,7 +75,7 @@ def evaluateModel():
             rightwrong[0] += 1
         
         print(f"---- Prompt ---- :\n {prompt}")
-        print(f"---- Given Answer ----: {givenAnswer}")
+        print(f"---- Given Answer ----:\n {givenAnswer}")
         print(f"---- Correct Answer --- :\n {correctAnswer}")
     print(f"Right/Wrong {rightwrong}")
 
